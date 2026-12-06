@@ -1,0 +1,12 @@
+/* About page only */
+
+/* ===== About Page ===== */
+.about-photo {
+    width: 100%;
+    max-height: 340px;
+    object-fit: cover;
+    background-color: #e6dfd0;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(40, 40, 30, 0.18);
+    margin: 25px 0;
+}

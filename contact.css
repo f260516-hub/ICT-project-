@@ -1,0 +1,58 @@
+/* Contact page only */
+
+/* ===== Contact Page ===== */
+.contact-details {
+    background-color: #fff;
+    border-left: 6px solid #c8893f;
+    border-radius: 12px;
+    padding: 22px 28px;
+    margin: 25px 0 35px 0;
+    box-shadow: 0 4px 14px rgba(40, 40, 30, 0.1);
+}
+
+.contact-details p {
+    margin: 6px 0;
+}
+
+#contact-form {
+    background-color: #fff;
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: 0 4px 14px rgba(40, 40, 30, 0.1);
+}
+
+#contact-form label {
+    display: block;
+    margin-top: 14px;
+    font-weight: bold;
+    color: #1f3a2e;
+}
+
+#contact-form input,
+#contact-form textarea {
+    width: 100%;
+    padding: 11px 12px;
+    margin-top: 6px;
+    border: 2px solid #ddd6c6;
+    border-radius: 8px;
+    background-color: #fbfaf7;
+    font-family: inherit;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+#contact-form input:focus,
+#contact-form textarea:focus {
+    outline: none;
+    border-color: #c8893f;
+    background-color: #fff;
+}
+
+#contact-form .btn {
+    margin-top: 20px;
+    background-color: #1f3a2e;
+}
+
+#contact-form .btn:hover {
+    background-color: #2f5d46;
+}

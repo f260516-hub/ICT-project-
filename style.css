@@ -1,0 +1,191 @@
+/* Shared styles used by ALL pages (header, nav, buttons, cards, footer) */
+
+/* ===== Basic Page Setup ===== */
+body {
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f4f2ec;
+    color: #2b2b28;
+    margin: 0;
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #1f3a2e;
+    margin-top: 0;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 21px;
+}
+
+p {
+    font-size: 17px;
+    color: #4a4840;
+}
+
+a {
+    color: #2f5d46;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ===== Layout Container ===== */
+.container {
+    width: 90%;
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 50px 0 30px 0;
+}
+
+/* Small gold line under every section heading */
+.container h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #c8893f;
+    border-radius: 2px;
+    margin-top: 10px;
+}
+
+/* ===== Header and Navigation Bar ===== */
+#main-header {
+    background-color: #1f3a2e;
+    padding: 14px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+#main-header .container {
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+#main-header h1 {
+    color: #f3d9a4;
+    font-size: 28px;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+#main-header h1::before {
+    content: "\2615  ";
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 8px;
+}
+
+nav a {
+    color: #e9efe9;
+    text-decoration: none;
+    font-size: 17px;
+    padding: 8px 16px;
+    border-radius: 25px;
+}
+
+nav a:hover {
+    background-color: #2f5d46;
+}
+
+nav a.active {
+    background-color: #c8893f;
+    color: #fff;
+}
+
+/* ===== Buttons ===== */
+.btn {
+    display: inline-block;
+    background-color: #c8893f;
+    color: #fff;
+    padding: 13px 30px;
+    border: none;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    font-family: inherit;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.btn:hover {
+    background-color: #b0752f;
+    transform: translateY(-2px);
+}
+
+/* ===== Cards (menu items and highlights) ===== */
+.card-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(40, 40, 30, 0.1);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 24px rgba(40, 40, 30, 0.18);
+}
+
+.card h3 {
+    margin: 18px 20px 6px 20px;
+}
+
+.card p {
+    margin: 0 20px 18px 20px;
+    font-size: 16px;
+}
+
+/* ===== Footer ===== */
+#footer {
+    background-color: #1f3a2e;
+    color: #f3d9a4;
+    text-align: center;
+    padding: 28px 20px;
+    margin-top: 50px;
+    border-top: 5px solid #c8893f;
+}
+
+#footer p {
+    margin: 0;
+    font-size: 15px;
+    color: #f3d9a4;
+}
+
+/* ===== Small Screens ===== */
+@media (max-width: 700px) {
+    #main-header .container {
+        justify-content: center;
+    }
+
+    #main-header h1 {
+        margin-bottom: 10px;
+    }
+}
